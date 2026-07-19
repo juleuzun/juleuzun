@@ -1,16 +1,42 @@
-## Hi there 👋
+# Hi, I'm Jule
 
-<!--
-**juleuzun/juleuzun** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Data Analytics | SQL | Power BI | Python
 
-Here are some ideas to get you started:
+Chemistry graduate and Management Information Systems student passionate about transforming data into actionable business insights.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🎓 Education
+
+- 🎓 B.Sc. in Chemistry
+- 🎓 Management Information Systems (Currently Studying)
+
+## 💻 Skills
+
+- SQL (SQL Server, T-SQL)
+- Power BI
+- DAX
+- Excel (Power Query, Power Pivot)
+- Python
+- Pandas
+- NumPy
+- Git & GitHub
+
+## 📂 Current Projects
+
+- 📊 Northwind SQL Business Analysis
+- 📈 Power BI E-Commerce Dashboard
+- 🐍 Python Patient Registration System
+- 📚 SQL & DAX Cheatsheets
+
+## 🌱 Currently Learning
+
+- Advanced SQL
+- Power BI
+- Python for Data Analysis
+- Data Visualization
+
+## 📫 Connect with Me
+
+- LinkedIn: www.linkedin.com/in/juleuzun
+
+
+
